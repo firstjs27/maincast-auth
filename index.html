@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Main Cast - Redirecting...</title>
+    <style>
+        body { background: #0D0D0D; color: #FFF; font-family: -apple-system, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; text-align: center; }
+        .crown { font-size: 48px; margin-bottom: 16px; }
+        a { color: #FFD700; }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="crown">👑</div>
+        <div>Redirecting to Main Cast...</div>
+        <div style="margin-top:20px;display:none" id="m"><a id="l" href="#">Open Main Cast</a></div>
+    </div>
+    <script>
+        var p = window.location.search;
+        var u = 'exp://m1cm5b4-anonymous-8081.exp.direct/--/' + p;
+        window.location.replace(u);
+        setTimeout(function(){ document.getElementById('m').style.display='block'; document.getElementById('l').href=u; }, 3000);
+    </script>
+</body>
+</html>
